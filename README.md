@@ -261,6 +261,36 @@ test_docs_available                PASSED
 
 ---
 
+## 📸 Screenshots
+
+### 🗂 Fleet Overview
+> KPI cards · Predicted vs True RUL scatter · Status donut · Engine fleet table
+
+![Fleet Overview](screenshots/fleet_overview.png)
+
+---
+
+### 🔍 Engine Detail
+> Health gauge · RUL degradation curve · 6-panel sensor trends
+
+![Engine Detail](screenshots/engine_detail.png)
+
+---
+
+### 📈 Model Performance
+> RMSE · MAE · R² · NASA Score · Error distribution · Residuals
+
+![Model Performance](screenshots/model_performance.png)
+
+---
+
+### 🚨 Alerts
+> Critical/warning alert boxes · RUL bar chart · CSV download
+
+![Alerts](screenshots/alerts.png)
+
+---
+
 ## 📂 Dataset
 
 **NASA CMAPSS FD004** — Commercial Modular Aero-Propulsion System Simulation
